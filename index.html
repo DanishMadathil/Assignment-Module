@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href= "stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- Header & Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">My Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="text-center text-white bg-dark p-5">
+        <h1>I'm Danish</h1>
+        <p>Web Developer</p>
+        <button class="btn btn-primary">View My Work</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container py-5 ">
+        <div class="row">
+            <div class="col-md-6">
+                <h2>About Me</h2>
+                <p>Hi, I'm a passionate front-end developer with experience in building responsive and interactive web applications. I specialize in crafting clean, efficient, and scalable code using HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="images/profile pic.jpe" class="img-fluid rounded w-50 h-40" alt="Profile Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container py-5">
+        <h2 class="text-center">Skills</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Frontend</h5>
+                        <p>HTML, CSS, JavaScript</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Backend</h5>
+                        <p>Node.js, Python</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Tools</h5>
+                        <p>Git, Bootstrap</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="container py-5">
+        <h2 class="text-center">Projects</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images/front-end..webp"class="card-image-top">
+                    <div class="card-body">
+                        <h5>Project 1</h5>
+                        <p>"A responsive e-commerce website built with HTML, CSS, and JavaScript, featuring product catalog, cart functionality, and mobile-friendly design. Designed for optimal user experience and performance."</p>
+                    </div>
+                </div>
+            </div>
+          
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container py-5">
+        <h2 class="text-center">Contact Me</h2>
+        <form>
+            <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Name">
+            </div>
+            <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Email">
+            </div>
+            <div class="mb-3">
+                <textarea class="form-control" placeholder="Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+    </section>
+
+    <footer class="footer bg-dark text-white text-center">
+        <p> 2025 My Portfolio. All rights reserved</p>
+    </footer>
+    
+
+
+</html>
